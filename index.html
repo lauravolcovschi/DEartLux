@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DEartLux — Acasă</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body onload="updateCartBadges(); fillContactBlocks();">
+  <header class="header">
+    <div class="container header__row">
+      <a class="logo" href="index.html"><span class="logo__mark">DE</span><span>artLux</span></a>
+      <nav class="nav">
+        <a href="shop.html">Magazin</a>
+        <a href="about.html">Despre</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="cart-btn" href="cart.html">Coș <span class="cart-badge" id="cartCount">0</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__grid">
+        <div>
+          <h1>DEartLux</h1>
+          <p class="subtitle">Magazin online cu produse elegante. Intră în Magazin, vezi produsul, adaugă în coș și plasează comanda (demo).</p>
+          <div class="product-actions">
+            <a class="btn btn--primary" href="shop.html">Intră în Magazin</a>
+            <a class="btn btn--ghost" href="about.html">Cine suntem</a>
+          </div>
+
+          <div class="muted" style="margin-top:14px">
+            <strong id="cShip"></strong>
+          </div>
+        </div>
+
+        <div class="box">
+          <h3 style="margin:0 0 6px">Contact rapid</h3>
+          <div class="muted">Email: <strong id="cEmail"></strong></div>
+          <div class="muted">Telefon: <strong id="cPhone"></strong></div>
+          <div class="muted">Oraș: <strong id="cCity"></strong></div>
+          <div style="margin-top:10px;display:flex;gap:10px;flex-wrap:wrap">
+            <a class="btn btn--primary btn--small" href="shop.html">Vezi produse</a>
+            <a class="btn btn--ghost btn--small" href="contact.html">Contact</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 style="margin:0 0 6px">Beneficii</h2>
+        <p class="muted" style="margin:0">🚚 Livrare 1–3 zile • 🔒 Plată sigură • ↩️ Retur simplu</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      © <span id="year"></span> DEartLux •
+      <a id="cInstagram" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </footer>
+
+  <script src="products.js"></script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

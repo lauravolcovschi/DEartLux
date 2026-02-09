@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DEartLux — Produs</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body onload="updateCartBadges(); fillContactBlocks();">
+  <header class="header">
+    <div class="container header__row">
+      <a class="logo" href="index.html"><span class="logo__mark">DE</span><span>artLux</span></a>
+      <nav class="nav">
+        <a href="shop.html">Magazin</a>
+        <a href="about.html">Despre</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="cart-btn" href="cart.html">Coș <span class="cart-badge" id="cartCount">0</span></a>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <a class="muted" href="shop.html">← Înapoi la Magazin</a>
+
+      <div class="two-col" style="margin-top:14px">
+        <div class="gallery" id="gallery"></div>
+
+        <div class="box">
+          <h2 id="pName" style="margin:0 0 6px"></h2>
+          <div class="muted" id="pCat"></div>
+          <div style="margin:10px 0;font-size:22px;font-weight:900" id="pPrice"></div>
+          <p class="muted" id="pDesc" style="margin:0 0 12px"></p>
+
+          <div class="product-actions">
+            <button class="btn btn--primary" id="addBtn">Adaugă în coș</button>
+            <a class="btn btn--ghost" href="cart.html">Vezi coșul</a>
+          </div>
+
+          <div class="muted" style="margin-top:12px">
+            <strong id="cShip"></strong> • Retur: 14 zile
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      © <span id="year"></span> DEartLux •
+      <a id="cInstagram" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </footer>
+
+  <script src="products.js"></script>
+  <script src="product.js"></script>
+</body>
+</html>
